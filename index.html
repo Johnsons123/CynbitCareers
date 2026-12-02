@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore careers and internships at Cynbit Technologies. Search and filter opportunities.">
+  <title>Careers at Cynbit — Find your next opportunity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Cynbit careers home"><span class="brand-mark">C</span><span>CYNBIT<span class="brand-light">/CAREERS</span></span></a>
+  <a class="back-link" href="https://www.cynbit.in/careers" target="_blank" rel="noreferrer">Visit official careers page ↗</a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse"></span> BUILD WHAT'S NEXT</div>
+      <h1>Find work that<br><em>moves you forward.</em></h1>
+      <p>Explore opportunities to build useful technology, learn with curious people, and make a meaningful impact at Cynbit.</p>
+      <a class="hero-cta" href="#open-roles">Explore open roles <span>↓</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="art-card"><span class="art-label">YOUR NEXT CHAPTER</span><div class="art-symbol">✳</div><strong>Ideas into<br>impact.</strong><span class="art-foot">CYNBIT · INDIA</span></div>
+      <span class="float-tag tag-a">01 / LEARN</span><span class="float-tag tag-b">02 / BUILD</span>
+    </div>
+    <div class="hero-meta"><span>REMOTE-FIRST · INDIA</span><span>GROW WITH PURPOSE ↘</span></div>
+  </section>
+
+  <section class="roles-section" id="open-roles">
+    <div class="section-heading">
+      <div><div class="eyebrow dark">OPPORTUNITIES</div><h2>Make your next move.</h2><p>Find a role that matches your skills and ambition.</p></div>
+      <div class="role-total"><strong id="total-count">20</strong><span>OPEN ROLES</span></div>
+    </div>
+    <div class="filters" role="search">
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search by role or skill..." aria-label="Search roles"></label>
+      <label class="select-wrap"><span class="sr-only">Department</span><select id="department"><option value="all">All departments</option><option>Tech</option><option>Business</option><option>Marketing & Growth</option></select></label>
+      <label class="select-wrap"><span class="sr-only">Work location</span><select id="location"><option value="all">All locations</option><option value="Remote">Remote</option><option value="Jaipur">Jaipur</option></select></label>
+      <button id="reset" class="reset-btn" type="button">Reset filters ↺</button>
+    </div>
+    <div class="chips" aria-label="Quick department filters">
+      <button class="chip active" data-filter="all">All roles</button><button class="chip" data-filter="Tech">Technology</button><button class="chip" data-filter="Business">Business</button><button class="chip" data-filter="Marketing & Growth">Marketing & Growth</button>
+    </div>
+    <div class="results-line"><span id="results-label" aria-live="polite">Showing 20 opportunities</span><span>UPDATED · DEC 2026</span></div>
+    <div id="role-grid" class="role-grid"></div>
+    <div id="empty-state" class="empty-state" hidden><div>⌕</div><h3>No matching roles found</h3><p>Try a different keyword or clear your filters.</p><button id="clear-empty" class="hero-cta">Clear all filters</button></div>
+  </section>
+  <section class="bottom-cta"><div><div class="eyebrow">CAN'T FIND YOUR ROLE?</div><h2>Good people make<br>great things happen.</h2><p>Share your portfolio and tell us where you can make a difference.</p></div><a href="mailto:opportunities@cynbit.in?subject=Career%20opportunity%20at%20Cynbit" class="contact-cta">Introduce yourself ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span><span>CYNBIT</span></a><span>Prototype concept · Independent candidate submission</span><a href="https://www.cynbit.in" target="_blank" rel="noreferrer">cynbit.in ↗</a></footer>
+<div class="modal-backdrop" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal"><button class="modal-close" id="modal-close" aria-label="Close details">×</button><div class="eyebrow dark" id="modal-dept">TECH INTERNSHIP</div><h2 id="modal-title"></h2><p id="modal-description"></p><div class="modal-meta" id="modal-meta"></div><div class="modal-actions"><a id="apply-link" class="hero-cta" href="#">Apply / enquire ↗</a><button id="modal-done" class="reset-btn">Close</button></div><small>Prototype notice: confirm the latest role requirements on Cynbit's official careers page before applying.</small></div></div>
+<script src="app.js"></script>
+</body></html>
