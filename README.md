@@ -12,7 +12,7 @@ The current careers page presents a long list of openings. This prototype adds a
 - Responsive layout and keyboard-dismissable modal
 
 ## Stack
-Vanilla HTML5, CSS3 and JavaScript. No framework, build step, API key or package installation required. This keeps the prototype lightweight and easy to deploy.
+HTML5, CSS3 and JavaScript. No framework, build step, API key or package installation required. This keeps the prototype lightweight and easy to deploy.
 
 ## Run locally
 Open `index.html` in a browser, or run:
